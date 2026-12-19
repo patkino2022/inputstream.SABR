@@ -14,7 +14,7 @@ on:
 
 env:
   ADDON_ID: inputstream.sabr
-  KODI_REF: 21.3-Omega
+  KODI_REF: 6da7084a843bf3e39a46b8b13a91eb4d9f2ce20a
   CLANG_FORMAT_VERSION: 18.1.8
 
 jobs:
