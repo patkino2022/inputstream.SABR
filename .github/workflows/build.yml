@@ -113,7 +113,7 @@ jobs:
       - name: Check out Kodi
         uses: actions/checkout@v7
         with:
-          repository: xbmc/xbmc
+          repository: CoreELEC/xbmc
           ref: ${{ env.KODI_REF }}
           path: kodi
           fetch-depth: 1
